@@ -39,3 +39,7 @@ Then start a new local session in the Code tab.
 ## Adjust it
 
 The settings are at the top of `hooks/snow.ts`: `FLAKES_AT` for how many flakes, `SLOW` and `FAST` for the fall speed, `DEEP` for the drift's height and `FILL` for how fast it refills.
+
+## License
+
+[MIT](LICENSE)
