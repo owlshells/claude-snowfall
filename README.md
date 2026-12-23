@@ -2,6 +2,8 @@
 
 A mod that adds light snowfall behind the conversation in the Code tab of the Claude desktop app.
 
+![Snow falling behind a Claude session, with a drift on top of the prompt box](assets/snowfall.gif)
+
 - Small, sparse flakes fall slowly and fade out toward the bottom of the window.
 - A drift slowly builds along the top edge of the prompt box.
 - Flakes move away from the mouse. Sweep across the drift to clear part of it, and it slowly fills back in.
