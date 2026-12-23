@@ -1,0 +1,7 @@
+{
+  "name": "snowfall",
+  "version": "0.1.0",
+  "description": "Light snowfall behind the conversation, with a drift that builds on the prompt box. /snow turns it on or off.",
+  "author": { "name": "owlshells" },
+  "repository": "https://github.com/owlshells/claude-snowfall"
+}

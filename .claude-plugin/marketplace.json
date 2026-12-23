@@ -1,0 +1,5 @@
+{
+  "name": "claude-snowfall",
+  "owner": { "name": "owlshells" },
+  "plugins": [{ "name": "snowfall", "source": "./" }]
+}
